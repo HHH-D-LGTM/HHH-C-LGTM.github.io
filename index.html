@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网页标题</title>
+    <style>
+        h1 {
+            color: #ffffff;
+            text-align: center;
+            margin-top: 120px;
+        }
+        body {
+            background: #111111;
+        }
+        .box-group {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 60px;
+        }
+        .item-wrap {
+            text-align: center;
+        }
+        .item-box {
+            width: 80px;
+            height: 80px;
+            border: 2px solid #fff;
+        }
+        .label {
+            color: white;
+            margin-top: 12px;
+            font-size: 15px;
+        }
+        .get-btn {
+            display: block;
+            width: 180px;
+            margin: 50px auto 0;
+            font-size: 36px;
+            color: red;
+            font-weight: bold;
+            cursor: pointer;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<script>
+const password = "FUCK117";
+let input = prompt("密钥");
+if(input !== password){
+    window.close();
+}
+</script>
+
+<h1>暗区突围四周年福利第二弹</h1>
+
+<div class="box-group">
+    <div class="item-wrap">
+        <div class="item-box"></div>
+        <div class="label">装扮券×400</div>
+    </div>
+    <div class="item-wrap">
+        <div class="item-box"></div>
+        <div class="label">科恩币×40万</div>
+    </div>
+    <div class="item-wrap">
+        <div class="item-box"></div>
+        <div class="label">6格安全箱礼包×1</div>
+    </div>
+</div>
+
+<div class="get-btn" onclick="location.href='bd.html'">点击领取</div>
+</body>
+</html>
